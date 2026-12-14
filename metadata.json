@@ -1,0 +1,8 @@
+{
+  "name": "Bubble Shooter",
+  "description": "Classic 2D Bubble Shooter puzzle game with unlimited levels, seamless CC0 background music, tactile sound effects, boosters, daily rewards, and collectible skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
